@@ -3,7 +3,7 @@
 # site via nginx. AriaNg talks directly to aria2's JSON-RPC from the browser —
 # no backend of its own, you just fill in host/port/secret once in its settings
 # page (it remembers via localStorage).
-FROM nginx:alpine@sha256:713fc2ebfd92e8217db451477182ee91944b123d2b1ee9fd5a8c6e91ca6c3a11
+FROM nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
 
 ARG ARIANG_VERSION=1.3.15
 
