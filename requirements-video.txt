@@ -6,4 +6,4 @@ you-get==0.4.1743
 cryptography==50.0.2
 qrcode[pil]==8.2
 curl-cffi==0.17.0  # X/Twitter Cloudflare bypass
-parsehub==2.4.4; python_version >= "3.12"  # optional ParseHub backend; lazily imported, auto-disabled below 3.12
+parsehub==2.4.8; python_version >= "3.12"  # optional ParseHub backend; lazily imported, auto-disabled below 3.12
